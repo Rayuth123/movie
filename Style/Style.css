@@ -1,0 +1,54 @@
+
+/* footer{
+    width: 100%;
+    background-color: aqua;
+    height: 300px;
+} */
+.box10{
+    width: 100%;
+    background-color: white;
+    height: 570px;
+    flex-direction: column;
+}
+.box0{
+    width: 100%;
+    background-color: gray;
+    height: 50%;
+    display: flex;
+}
+#box1{
+    height: 100%;
+    width: 30%;
+    text-align: center;
+}
+#box2{
+    height: 100%;
+    width: 30%;
+}
+#box3{
+    height: 100%;
+    width: 40%;
+}
+#pic1{
+    height: 50px;
+    border: none;
+    border-radius: 50%;
+}
+#pic2{
+    height: 50px;
+    border: none;
+    border-radius: 50%;
+    
+}
+.box1{
+    height: 50%;
+    background-color: gray;
+}
+#ok{
+    height: 80px;
+    margin-left: 100px;
+}
+#o{
+    margin-left: 100px;
+}
+
